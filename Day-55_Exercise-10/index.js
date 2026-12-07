@@ -33,3 +33,4 @@ data = {
 var name = data['adj'][n1] + " " + data['name'][n2] + " " +  data['another'][n3];
 
 console.log(name)
+
